@@ -6,7 +6,7 @@ interface CrossProps {
 
 const Cross: React.FC<CrossProps> = () => {
     return (
-        <svg className='stroke-[#57c5c6] w-60 h-20' viewBox="6 6 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg className='stroke-[#57c5c6] w-full h-full' viewBox="6 6 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
             <g id="SVGRepo_bgCarrier" strokeWidth="0"></g>
             <g id="SVGRepo_tracerCarrier" strokeLinecap="round" strokeLinejoin="round"></g>
             <g id="SVGRepo_iconCarrier"> 

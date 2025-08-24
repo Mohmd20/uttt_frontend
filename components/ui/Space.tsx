@@ -50,7 +50,9 @@ const Space: React.FC<SpaceProps> = ({ setBoard, counter, children, id, setCount
       type="button"
       disabled={counter >= 9 || isSelected}
       onClick={handleClick}
-      className="bg-white border border-[#eaedf1] rounded-2xl w-[114px] h-[114px] p-3 text-4xl flex justify-center items-center" // اصلاح w-30 و h-30 به مقادیر معتبر
+      className="bg-white border border-[#eaedf1] rounded-2xl  
+      w-[29vw] h-[29vw] sm:w-40 sm:h-40
+      p-3 text-4xl flex justify-center items-center" 
       animate={
         isSelected
           ? { scale: 1.06, boxShadow: '0px 4px 10px 1px rgba(0,0,0,0.24)' }

@@ -26,16 +26,18 @@ const GameTemplate: React.FC<GameTemplateProps> = () => {
   const [boardState, setBoard] = useState(board)
   const [counter, setCounter] = useState(0)
   return (
-    <div className='flex flex-col items-center justify-center min-h-screen w-full'>
+    <div className='flex flex-col items-center min-h-screen w-full'>
+      <div className="flex flex-col items-center w-full mt-40">
       <div className='mb-3'>
         {counter % 2 !== 0 ? <XheadSvg /> : <OheadSvg />}
       </div>
-      <div className="grid grid-cols-3 gap-3 px-4">
+      <div className="grid grid-cols-3 gap-[.8rem]  bg-[#dcdcdcb6 justify-items-center">
         {boardState.map(b => (
           <Space setBoard={setBoard} counter={counter} id={b.id} setCounter={setCounter} key={b.id} >
             {b.value}
           </Space>
         ))}
+      </div>
       </div>
     </div>
   );
